@@ -15,8 +15,9 @@
 I'm a second-year IT student at FIT BUT. Most of my code is low-level, written in C and C++
 on Linux. I'm also comfortable on the front end and build interfaces in React.
 
-Most of my projects so far come from university, some solo and some in teams. One you can
-look at is [Tactical Battleship](https://github.com/julieVVK/tactical-battleship), a multiplayer
-web game made by five of us.
+Most of my projects so far come from university, some solo and some in teams.
+On the low-level side there is [a compiler in C](https://github.com/Geron1x/IFJ_compiler_wannacry)
+that I wrote with four classmates, and on the web side
+[Tactical Battleship](https://github.com/julieVVK/tactical-battleship), a multiplayer game made by five of us.
 
 Other tools I use: Python, Bash, Git, Make, CMake.
