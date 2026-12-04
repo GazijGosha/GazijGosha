@@ -1,9 +1,6 @@
 <h1 align="center">Heorhiy Haziy</h1>
 
-<p align="center">
-  <b>IT student at FIT BUT, Brno</b><br>
-  I write compilers in C, design processors in VHDL and build real-time web apps.
-</p>
+<p align="center">IT student at FIT BUT in Brno</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
@@ -16,51 +13,25 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </p>
 
----
+I'm in my second year of IT at FIT BUT. I mostly write C on Linux, and this year I started
+with VHDL as well. Web stuff I do mainly when a team project needs it.
 
-### About me
+### Projects
 
-- I like knowing what happens under the hood — how source code turns into instructions,
-  and how instructions turn into signals.
-- Most at home writing C on Linux, but happy to switch to VHDL or a React front end
-  when the project calls for it.
-- 2nd-year student, currently digging into compilers, digital design and signal processing.
+[Tactical Battleship](https://github.com/julieVVK/tactical-battleship) is a multiplayer battleship
+game we made in a team of five for a university course. You can play against another person or
+a bot, and besides normal shots there are gadgets. I wrote the shot logic for cells and gadgets
+and fixed some bugs in the bot game. The front end is React with Vite, the server runs on Node.js.
 
-### Featured projects
+For the compilers course we wrote a compiler in C as a team. It has a scanner, a parser,
+semantic checks and a code generator that outputs the course's intermediate code.
+The symbol table is a binary search tree.
 
-#### [Tactical Battleship](https://github.com/julieVVK/tactical-battleship)
-A real-time multiplayer take on the classic game, built by a team of five.
-Players fight each other or a bot, use gadgets, and every move shows up instantly for both sides.
+In VHDL I made a small processor that runs programs in an extended version of Brainf*ck.
+Loops are handled with a return address stack and the control unit is a state machine.
 
-`React 19` `Vite` `Node.js`
+Smaller school projects: a UART receiver in VHDL, a Python script that decodes a text message
+hidden in a PSK-modulated audio file, process synchronization with semaphores in C,
+and a SAT encoding of a puzzle.
 
-**My part:** cell and gadget shot mechanics, fixes in the bot game flow, code cleanup.
-
-#### Compiler in C
-A full compiler written from scratch as a team — plain source text in, executable intermediate code out.
-
-```
-source → scanner → parser → AST → semantic analysis → code generation
-```
-
-Hand-written lexer, recursive-descent parser with a dedicated expression parser,
-BST-based symbol table and a code generator for the target IR.
-
-#### Brainf*ck CPU in VHDL
-A processor that executes an extended Brainf*ck instruction set at the hardware level:
-program counter, data pointer, return-address stack for loops and an FSM-based controller.
-
-#### More things I've built
-
-| Project | What it does | Tech |
-|---|---|---|
-| UART receiver | Receives serial data bit by bit using a finite state machine | VHDL |
-| PSK audio decoder | Extracts a hidden text message from audio modulated on two carrier frequencies | Python |
-| Process synchronisation | Coordinates concurrent processes with POSIX semaphores | C |
-| SAT encoding | Solves a combinatorial problem by translating it into a SAT formula | C |
-
-### Toolbox
-
-**Languages:** C · C++ · Python · JavaScript · VHDL · Bash<br>
-**Web:** React · Node.js<br>
-**Tools:** Linux · Git · Make · CMake
+Other tools I use: Bash, Git, Make, CMake.
